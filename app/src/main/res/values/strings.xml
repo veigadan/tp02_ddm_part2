@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TP02 - Livros</string>
+    <string name="title_activity_detalhes_livro">DetalhesLivro</string>
+</resources>
